@@ -1,6 +1,6 @@
 ---
 name: find-volunteering
-description: Find volunteering opportunities on hangel that fit a person's interests, skills, city, time and format. Use when the user asks where they can volunteer, wants an opportunity matched to their skills, or asks about online, remote or urgent volunteering in Turkiye.
+description: Find volunteering opportunities on hangel that fit a person's interests, skills, city, time and format. Use when the user asks where they can volunteer, wants an opportunity matched to their skills, or asks about online, remote or urgent volunteering in Türkiye (Turkey).
 ---
 
 To find volunteering opportunities:

@@ -2,17 +2,28 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "hangel",
   "displayName": "hangel",
-  "version": "1.0.0",
-  "description": "Find volunteering opportunities, plan NGO events and volunteer calls, scan open grant and funding calls, and shop for donations on hangel, a Turkiye-based social impact platform. Uses hangel's read-only public MCP server.",
+  "version": "1.1.0",
+  "description": "Read-only access to public data on hangel, a social impact platform based in Türkiye (Turkey): NGOs, events, volunteering, open grant calls, donation-through-shopping stores and products, a civil-society library and hangel News, an independent international news portal about civil society; platform_info lists the pages for registering an association, foundation or club and for the event management panel, volunteering and disaster mode. Queries in 12 languages; every tool has an output schema; list tools are paginated with cursors.",
   "logo": "./logo.png",
   "suggestedPrompts": [
     "What environmental volunteering opportunities are open right now?",
     "Which grant and funding calls for youth organisations are open now? Sort them by deadline.",
     "Show running shoes on hangel Market, starting with the highest donation rate."
   ],
-  "author": { "name": "hangel", "email": "info@hangel.org", "url": "https://hangel.org" },
+  "author": {
+    "name": "hangel",
+    "email": "info@hangel.org",
+    "url": "https://hangel.org"
+  },
   "homepage": "https://hangel.org/developers/claude",
   "repository": "https://github.com/hangelapp/hangel-plugin",
   "license": "MIT",
-  "keywords": ["hangel", "ngo", "volunteering", "grants", "civil-society", "turkiye"]
+  "keywords": [
+    "hangel",
+    "ngo",
+    "volunteering",
+    "grants",
+    "civil-society",
+    "turkiye"
+  ]
 }
